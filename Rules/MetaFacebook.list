@@ -1,0 +1,43 @@
+// 👻━━━━━━━━━━━━━━━━━━━ MetaFacebook专项分流规则 ━━━━━━━━━━━━━━━━━━━━👻
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·        ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年11月27日————新建 MetaFacebook 专项分流规则
+// 
+// 👻·························· [ 核心 ] ·····························👻
+
+// 【Facebook 主域名】访问 Facebook 网页版、移动端及核心服务的入口。
+host-suffix, facebook.com, MetaFacebook
+
+// 【Graph API 接口】社交图谱、账号鉴权与状态同步核心接口（如 graph.facebook.com）。
+host, graph.facebook.com, MetaFacebook
+
+// 【短链与跳转域】Facebook 官方短网址及站外安全跳转域名（fb.me / fb.com）。
+host-suffix, fb.me, MetaFacebook
+host-suffix, fb.com, MetaFacebook
+
+// 【Meta 账号中心】统一账号登录、跨应用授权与安全验证域名（accountscenter）。
+host-suffix, meta.com, MetaFacebook
+
+// 👻·························· [ 媒体与资源 ] ·····················👻
+
+// 【静态资源 CDN】Facebook 图片、视频流与头像分发网络核心域名（fbcdn.net）。
+host-suffix, fbcdn.net, MetaFacebook
+
+// 【外部链接预览】站外网页抓取与分享卡片预览服务域名（fbsbx.com）。
+host-suffix, fbsbx.com, MetaFacebook
+
+// 👻··························· [ 即时通讯 ] ·····················👻
+
+// 【Messenger 主域】Facebook 独立即时通讯服务及网页端域名。
+host-suffix, messenger.com, MetaFacebook
+
+// 【Messenger 长连接】移动端实时消息推送与长连接网关域名（edge-mqtt）。
+host-keyword, edge-mqtt, MetaFacebook
+
+// 👻━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━👻
