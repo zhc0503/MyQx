@@ -13,6 +13,9 @@
 
 // 👻·························· [ 核心 ] ·····························👻
 
+// Grok 官网主域名 (Web版聊天界面)
+HOST-SUFFIX, github.com, Github
+
 //Github Raw 托管
 HOST, raw.githubusercontent.com, Github
 HOST, gist.githubusercontent.com, Github
