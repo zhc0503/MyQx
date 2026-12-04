@@ -12,7 +12,7 @@
 
 3、AIRPORT      
 
-
+4、SYNTAX
 
       
 正文      
@@ -47,6 +47,19 @@ Talkatone：【美国网络电话分流规则】
 魔戒(按量永久)      
 https://mojie.me/
 
+
+
+### SYNTAX
+
+HOST	          匹配完整域名
+HOST-SUFFIX	    匹配域名及其子域名
+HOST-WILDCARD   匹配通配符模式
+HOST-KEYWORD    匹配域名包含指定关键词
+USER-AGENT	    客户端标识
+IP-CIDR	    IPv4 地址段
+IP6-CIDR	    IPv6 地址段
+GEOIP	          目标 IP 的地理归属
+IP-ASN	    目标 IP 所属的自治系统
 
 
 ## 特别说明：  
