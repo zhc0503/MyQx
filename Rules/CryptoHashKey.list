@@ -1,0 +1,25 @@
+// 🔑━━━━━━━━━━━━━━━━━━━ CryptoHashKey专项分流规则 ━━━━━━━━━━━━━━━━━━━━🔑
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年12月9日————新建 CryptoHashKey 专项分流规则
+
+// 🔑·························· [ 核心 ] ·····························🔑
+
+// 【主站与交易】覆盖 HashKey Exchange 香港站、HashKey Global（global）及集团接口
+host-suffix, hashkey.com, CryptoHashKey
+
+// 🔑························ [ 链与基建 ] ···························🔑
+
+// 【HashKey 链】HashKey Chain 官网、HSK 生态门户与链上关联入口
+host-suffix, hsk.xyz, CryptoHashKey
+
+// 【云与节点】HashKey Cloud 节点与质押基础设施服务域名
+host-suffix, hashkey.cloud, CryptoHashKey
+
+// 🔑━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━🔑
