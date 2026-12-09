@@ -4,39 +4,61 @@
 //          .        /\_/\      ˚✧
 //               ~~~( •₋• )~~~ 
 //         ⋆      ฅ/  By  \ฅ    ˚
-//                 · 老板 ·        ⋆
+//                · 喵大人 ·      ⋆
 //            ˚✧       ⋆      ○
 // 
 // 2026年12月4日————新建 AnthropicClaude 专项分流规则
+// 2026年12月9日————根据 CV规则精简优化
 // 
 // 👻·························· [ 核心 ] ·····························👻
 
-// 【Claude 主域名】访问 Claude 网页对话及客户端核心服务的主要入口。
+// 【Claude 网页版】网页对话、OAuth、下载更新等
 host-suffix, claude.ai, AnthropicClaude
 
-// 【Anthropic 官网】Anthropic 公司官网、研究发布与基础域名。
+// 【Anthropic 主域名】官网、API、控制台、文档、statsig、MCP Tunnel 等全部子域
 host-suffix, anthropic.com, AnthropicClaude
 
-// 【API 核心接口】Claude 模型调用与开发者接口核心域名（api.anthropic.com）。
-host, api.anthropic.com, AnthropicClaude
+// 【Claude 新主域名】platform、sso、文档等
+host-suffix, claude.com, AnthropicClaude
 
-// 【开发者控制台】Anthropic Console 后台、API Key 与账单管理域名。
-host, console.anthropic.com, AnthropicClaude
-
-// 【MCP 协议站】Model Context Protocol 官方文档与生态资源域名。
-host-suffix, modelcontextprotocol.io, AnthropicClaude
+// 【官方短链】
+host-suffix, clau.de, AnthropicClaude
 
 // 👻·························· [ 沙箱与资源 ] ·····················👻
 
-// 【Artifacts 沙箱】Claude Artifacts 代码渲染、交互预览与用户内容隔离域名。
+// 【Artifacts 沙箱】网页版 Artifacts 预览与用户内容
 host-suffix, claudeusercontent.com, AnthropicClaude
 
-// 【静态资源 CDN】Claude 前端静态文件、样式与脚本加速域名。
-host-suffix, claude.com, AnthropicClaude
+// 👻·························· [ MCP 相关 ] ·······················👻
+
+// 【MCP 可视化资源】实际使用中会访问
+host-suffix, claudemcpcontent.com, AnthropicClaude
+host-suffix, claudemcpclient.com, AnthropicClaude
+
+// 【MCP 官方文档】可选
+// host-suffix, modelcontextprotocol.io, AnthropicClaude
+
+// 👻·························· [ 认证与 CDN ] ·····················👻
+
+// 【Auth0 登录】专属认证域名，建议常开
+host, anthropic.auth0.com, AnthropicClaude
+
+// 【CDN 镜像】网页加载慢时再开
+// host, anthropic.com.cdn.cloudflare.net, AnthropicClaude
+// host, servd-anthropic-website.b-cdn.net, AnthropicClaude
 
 // 👻··························· [ 遥测与风控 ] ·····················👻
 
-// 【接口埋点与遥测】Claude 客户端事件上报与状态检测域名（statsig / sentry 关键词兜底）。
-host-keyword, anthropic, AnthropicClaude
+// 【特性开关】如需网络层屏蔽，取消注释（建议优先用环境变量关闭）
+// host, statsig.anthropic.com, REJECT
+
+// 【错误上报】全局屏蔽 Sentry（注意会影响其他软件）
+// host-suffix, ingest.sentry.io, REJECT
+
+// 👻·························· [ 兜底关键字 ] ·····················👻
+
+// 默认注释，仅在排错时临时开启
+// host-keyword, anthropic, AnthropicClaude
+// host-keyword, claude, AnthropicClaude
 
 // 👻━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━👻
