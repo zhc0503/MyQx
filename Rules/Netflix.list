@@ -1,0 +1,70 @@
+// 🎬━━━━━━━━━━━━━━━━━━━━━━ Netflix专项分流规则 ━━━━━━━━━━━━━━━━━━━━━━🎬
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年12月9日————新建 Netflix 专项分流规则
+
+// 🎬·························· [ 核心 ] ·····························🎬
+
+// 【主站与接口】Netflix 网页端、账号鉴权、片库检索及客户端核心入口
+host-suffix, netflix.com, Netflix
+
+// 【底层基础设施】Netflix 内部服务与网络架构关联域名
+host-suffix, netflix.net, Netflix
+
+// 【官方测速站】Fast.com，打开即可直接实测当前 Netflix 策略组节点的真实播放带宽
+host-suffix, fast.com, Netflix
+
+// 🎬······················· [ 媒体与资源 ] ··························🎬
+
+// 【视频流媒体】Open Connect 视频流分发核心域，主要带宽消耗通道
+host-suffix, nflxvideo.net, Netflix
+
+// 【海报与封面】剧集封面、缩略图及预告片静态图片 CDN
+host-suffix, nflximg.com, Netflix
+host-suffix, nflximg.net, Netflix
+
+// 【前端静态域】网页端播放器脚本、样式与交互组件资源
+host-suffix, nflxext.com, Netflix
+
+// 【字幕与元数据】多语言字幕文件、音轨配置及内容元数据分发域
+host-suffix, nflxso.net, Netflix
+
+// 🎬······················ [ 客户端与风控 ] ·························🎬
+
+// 【移动端接口】AWS 负载均衡后端通道，iOS/iPadOS 与客户端核心交互域名
+host-keyword, dualstack.apiproxy-, Netflix
+
+// 【状态上报域】客户端播放遥测与网络状态同步通道
+host-keyword, dualstack.ichnaea-web-, Netflix
+
+// 【TV 端鉴权】Apple TV 与智能电视客户端专用设备鉴权接口
+host-keyword, apiproxy-device-prod-nlb-, Netflix
+
+// 【防代理检测】客户端内置 DNS 与区域一致性探测域名（覆盖 0~9 编号）
+host-keyword, netflixdnstest, Netflix
+
+// 🎬······················· [ 专属 IP 段 ] ··························🎬
+
+// 【AS2906 兜底】Netflix Open Connect 核心 IPv4 网段，防止客户端直连 IP 绕过分流
+ip-cidr, 23.246.0.0/18, Netflix
+ip-cidr, 37.77.184.0/21, Netflix
+ip-cidr, 45.57.0.0/17, Netflix
+ip-cidr, 64.120.128.0/17, Netflix
+ip-cidr, 66.197.128.0/17, Netflix
+ip-cidr, 69.53.224.0/19, Netflix
+ip-cidr, 108.175.32.0/20, Netflix
+ip-cidr, 185.2.220.0/22, Netflix
+ip-cidr, 185.9.188.0/22, Netflix
+ip-cidr, 192.173.64.0/18, Netflix
+ip-cidr, 198.38.96.0/19, Netflix
+ip-cidr, 198.45.48.0/20, Netflix
+ip-cidr, 207.45.72.0/22, Netflix
+ip-cidr, 208.75.76.0/22, Netflix
+
+// 🎬━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━🎬
