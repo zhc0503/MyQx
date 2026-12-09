@@ -1,0 +1,55 @@
+// 📚━━━━━━━━━━━━━━━━━━━━ Wikipedia专项分流规则 ━━━━━━━━━━━━━━━━━━━━━━📚
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年12月9日————新建 Wikipedia 及 Wikimedia 全系专项分流规则
+
+// 📚·························· [ 核心 ] ·····························📚
+
+// 【维基百科主域】覆盖中英文及各语种网页端、移动端（m.）与客户端接口
+host-suffix, wikipedia.org, Wikipedia
+
+// 【媒体与图床域】极关键，托管词条配图、数学公式（upload）与统一登录（login）
+host-suffix, wikimedia.org, Wikipedia
+
+// 【官方短链接】维基媒体官方短网址跳转域名
+host-suffix, w.wiki, Wikipedia
+
+// 📚······················· [ 姊妹项目 ] ····························📚
+
+// 【维基词典】多语种词源、音标与释义查询站点（Wiktionary）
+host-suffix, wiktionary.org, Wikipedia
+
+// 【维基数据】结构化知识库与跨语言词条关联数据域（Wikidata）
+host-suffix, wikidata.org, Wikipedia
+
+// 【维基文库】公有领域古籍、文献与原始资料库（Wikisource）
+host-suffix, wikisource.org, Wikipedia
+
+// 【维基语录】名人名言与演讲摘录资料库（Wikiquote）
+host-suffix, wikiquote.org, Wikipedia
+
+// 【维基教科书】开源教材与学习手册站点（Wikibooks）
+host-suffix, wikibooks.org, Wikipedia
+
+// 【维基导游】全球城市与目的地旅行指南（Wikivoyage）
+host-suffix, wikivoyage.org, Wikipedia
+
+// 【新闻与学院】维基新闻与维基学院关联域名
+host-suffix, wikinews.org, Wikipedia
+host-suffix, wikiversity.org, Wikipedia
+
+// 📚······················· [ 技术与组织 ] ··························📚
+
+// 【技术文档域】MediaWiki 开源引擎文档与开发者资源站
+host-suffix, mediawiki.org, Wikipedia
+
+// 【基金会官网】维基媒体基金会主站与官方公告域名
+host-suffix, wikimediafoundation.org, Wikipedia
+
+// 📚━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━📚
