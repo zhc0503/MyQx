@@ -1,0 +1,39 @@
+// 💧━━━━━━━━━━━━━━━━━━━━ Hyperliquid专项分流规则 ━━━━━━━━━━━━━━━━━━━━━💧
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年12月9日————新建 Hyperliquid 专项分流规则
+//
+//
+// *************** 特别提示 ***************
+// Hyperliquid 策略组不要绑定美国节点
+// 美国为 Hyperliquid 官方受限制区域
+// ***************************************
+//
+//
+//
+// 💧·························· [ 核心 ] ·····························💧
+
+// 【主网核心域】统一覆盖交易前端（app）、REST/WS 接口（api）及 HyperEVM RPC（rpc）
+host-suffix, hyperliquid.xyz, Hyperliquid
+
+// 【基金会官网】Hyper Foundation 官方站点、质押与治理门户
+host-suffix, hyperfoundation.org, Hyperliquid
+
+// 【官方测试网】测试网前端、API 接口与 HyperEVM 测试网 RPC
+host-suffix, hyperliquid-testnet.xyz, Hyperliquid
+
+// 💧······················· [ 文档与工具 ] ··························💧
+
+// 【官方文档站】Hyperliquid 开发者文档与 API 接口说明（GitBook）
+host, hyperliquid.gitbook.io, Hyperliquid
+
+// 【EVM 浏览器】HyperEVM 官方区块浏览器（Chain ID 999）
+host-suffix, hyperevmscan.io, Hyperliquid
+
+// 💧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━💧
