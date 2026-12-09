@@ -1,0 +1,60 @@
+// 🪟━━━━━━━━━━━━━━━━━━━ MicrosoftCore专项分流规则 ━━━━━━━━━━━━━━━━━━━━🪟
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年12月9日————升级原 OneNote 规则为 MicrosoftCore，补齐同步底座并避开系统更新
+
+// 📒······················· [ OneNote 与云盘 ] ······················📒
+
+// 【OneNote 核心】OneNote 网页端、客户端同步及剪藏组件域名
+host-suffix, onenote.com, MicrosoftCore
+host-suffix, onenote.net, MicrosoftCore
+
+// 【OneDrive 核心】OneNote 笔记本底层存储、API 及文件附件分发域
+host-suffix, onedrive.com, MicrosoftCore
+host-suffix, 1drv.com, MicrosoftCore
+host-suffix, 1drv.ms, MicrosoftCore
+
+// 【云端存储底座】SharePoint 个人/组织存储与 OneNote 媒体预览微服务
+host-suffix, sharepoint.com, MicrosoftCore
+host-suffix, sharepointonline.com, MicrosoftCore
+host-suffix, svc.ms, MicrosoftCore
+
+// 🔐······················· [ 账户与接口 ] ··························🔐
+
+// 【微软账号鉴权】精确拦截登录与账户中心，避免用 microsoft.com 误吸系统更新流量
+host, login.microsoft.com, MicrosoftCore
+host, account.microsoft.com, MicrosoftCore
+host-suffix, microsoftonline.com, MicrosoftCore
+
+// 【核心数据接口】Microsoft Graph API，支撑 OneNote / OneDrive / Outlook 数据同步
+host, graph.microsoft.com, MicrosoftCore
+
+// 【验证与静态资源】双重验证（MFA）、OAuth 脚本与登录页图标资源
+host-suffix, msauth.net, MicrosoftCore
+host-suffix, msftauth.net, MicrosoftCore
+host-suffix, gfx.ms, MicrosoftCore
+
+// 📧······················· [ Office 与邮箱 ] ·······················📧
+
+// 【Live 服务域】覆盖 onedrive.live.com、login.live.com 及 d.docs.live.net 笔记同步通道
+host-suffix, live.com, MicrosoftCore
+host-suffix, live.net, MicrosoftCore
+
+// 【Office 套件】网页版 Office 组件、配置同步及前端样式静态资源
+host-suffix, office.com, MicrosoftCore
+host-suffix, office.net, MicrosoftCore
+host-suffix, office365.com, MicrosoftCore
+host-suffix, msocdn.com, MicrosoftCore
+host-suffix, sfx.ms, MicrosoftCore
+
+// 【Outlook 邮箱】个人与微软账号邮箱收发及网页入口
+host-suffix, outlook.com, MicrosoftCore
+host-suffix, hotmail.com, MicrosoftCore
+
+// 🪟━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━🪟
