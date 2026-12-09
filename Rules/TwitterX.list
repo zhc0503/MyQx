@@ -1,6 +1,6 @@
 // 🔭━━━━━━━━━━━━━━━━━━━━━━━━━━ TwitterX专项分流规则 ━━━━━━━━━━━━━━━━━━━━━━━━━━🔭
 // 
-//              ⋆｡˚         ⋆     
+//              ⋆｡˚         ⋆     
 //          .        /\_/\      ˚✧
 //               ~~~( •₋• )~~~ 
 //         ⋆      ฅ/  By  \ฅ    ˚
@@ -9,125 +9,54 @@
 // 
 // 2026年1月9日————创建文件，针对X建立专项分流规则
 // 2026年1月31日————域名是自己反复抓包测试得出的
-// 2026年1月31日————优化代码界面，逐行注释域名含义
 // 2026年2月9日————优化注释内容
+// 2026年12月9日————修复x.com关键词误伤、补充no-resolve与twttr底层域
 
 // 🔭·························· [ 核心 ] ·····························🔭
 
-// 主域名
+// 主域名与官方短域名（已覆盖全部 *.twitter.com 与 *.x.com 子域）
 HOST-SUFFIX,twitter.com,TwitterX
-// 官方短域名
 HOST-SUFFIX,x.com,TwitterX
 // 短链接服务
 HOST-SUFFIX,t.co,TwitterX
-// 移动端域名
-HOST-SUFFIX,mobile.twitter.com,TwitterX
-// 静态资源
+// 静态资源与媒体CDN
 HOST-SUFFIX,twimg.com,TwitterX
-// 开发者平台
-HOST-SUFFIX,dev.twitter.com,TwitterX
-// 状态页面
-HOST-SUFFIX,status.twitter.com,TwitterX
+// 底层SDK与历史关联域
+HOST-SUFFIX,twttr.com,TwitterX
+HOST-SUFFIX,twttr.net,TwitterX
+HOST-SUFFIX,twtrdns.net,TwitterX
 
-// 🔭·························· [ API ] ·····························🔭
+// 🔭·························· [ 媒体与直播 ] ·······················🔭
 
-// API服务
-HOST-SUFFIX,api.twitter.com,TwitterX
-// 流式API
-HOST-SUFFIX,stream.twitter.com,TwitterX
-// 上传API
-HOST-SUFFIX,upload.twitter.com,TwitterX
-// 广告API
-HOST-SUFFIX,ads-api.twitter.com,TwitterX
-// 分析API
-HOST-SUFFIX,analytics.twitter.com,TwitterX
-// 企业API
-HOST-SUFFIX,enterprise.twitter.com,TwitterX
-
-// 🔭·························· [ 媒体 ] ·····························🔭
-
-// 图片服务
-HOST-SUFFIX,pbs.twimg.com,TwitterX
-// 视频服务
-HOST-SUFFIX,video.twimg.com,TwitterX
 // 直播服务
 HOST-SUFFIX,pscp.tv,TwitterX
-// Periscope直播
 HOST-SUFFIX,periscope.tv,TwitterX
 // 视频直播CDN
 HOST-SUFFIX,live-video.net,TwitterX
-// 媒体编码服务
-HOST-SUFFIX,encode.twitter.com,TwitterX
 
-// 🔭·························· [ 消息 ] ·····························🔭
+// 🔭·························· [ 生态与第三方CDN ] ··················🔭
 
-// 私信服务
-HOST-SUFFIX,direct.twitter.com,TwitterX
-// 推送服务
-HOST-SUFFIX,push.twitter.com,TwitterX
-// 消息队列服务
-HOST-SUFFIX,queue.twitter.com,TwitterX
-
-// 🔭·························· [ 账户 ] ·····························🔭
-
-// 账户服务
-HOST-SUFFIX,account.twitter.com,TwitterX
-// 登录服务
-HOST-SUFFIX,login.twitter.com,TwitterX
-// 注册服务
-HOST-SUFFIX,signup.twitter.com,TwitterX
-// 验证服务
-HOST-SUFFIX,verify.twitter.com,TwitterX
-// 密码重置
-HOST-SUFFIX,password.twitter.com,TwitterX
-
-// 🔭·························· [ 广告 ] ·····························🔭
-
-// 广告服务
-HOST-SUFFIX,ads.twitter.com,TwitterX
-// 广告平台
-HOST-SUFFIX,ads-marketing.twitter.com,TwitterX
-// 广告分析
-HOST-SUFFIX,ads-analytics.twitter.com,TwitterX
-// 广告创意
-HOST-SUFFIX,ads-creative.twitter.com,TwitterX
-
-// 🔭·························· [ 开发者 ] ···························🔭
-
-// 开发者文档
-HOST-SUFFIX,developer.twitter.com,TwitterX
-// 应用管理
-HOST-SUFFIX,apps.twitter.com,TwitterX
-// 开发者工具
-HOST-SUFFIX,devices.twitter.com,TwitterX
-// 字体资源
+// 内嵌Grok AI服务
+HOST-SUFFIX,x.ai,TwitterX
+HOST-SUFFIX,grok.com,TwitterX
+// 字体与外部CDN
 HOST-SUFFIX,twemoji.com,TwitterX
-
-// 🔭·························· [ 第三方 ] ···························🔭
-
-// CDN服务
-HOST-SUFFIX,cdn.twitter.com,TwitterX
-// 内容分发网络
-HOST-SUFFIX,twitter.cdn.cloudflare.net,TwitterX
-// 字体CDN
 HOST-SUFFIX,twemoji.maxcdn.com,TwitterX
-// 图片CDN
 HOST-SUFFIX,twimg.edgesuite.net,TwitterX
+HOST-SUFFIX,twitter.cdn.cloudflare.net,TwitterX
 
 // 🔭·························· [ 关键词 ] ···························🔭
 
-// 包含twitter关键词的域名
+// 包含twitter关键词的域名（注意：不可添加 x.com 关键词，会误伤 netflix.com 等域名）
 HOST-KEYWORD,twitter,TwitterX
-// 包含x.com关键词的域名
-HOST-KEYWORD,x.com,TwitterX
+HOST-KEYWORD,twimg,TwitterX
 
 // 🔭·························· [ IP地址 ] ···························🔭
 
-// IPv4地址段
-IP-CIDR,104.244.42.0/24,TwitterX
-// IPv4地址段
-IP-CIDR,104.244.43.0/24,TwitterX
-// IPv4地址段
-IP-CIDR,199.96.56.0/21,TwitterX
+// X官方AS13414核心IPv4地址段（务必保留 no-resolve 防止本地DNS解析阻塞）
+IP-CIDR,104.244.40.0/21,TwitterX,no-resolve
+IP-CIDR,199.96.56.0/21,TwitterX,no-resolve
+IP-CIDR,69.195.160.0/19,TwitterX,no-resolve
+IP-CIDR,192.133.76.0/22,TwitterX,no-resolve
 
 // 🔭━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━🔭
