@@ -1,0 +1,54 @@
+// 🌐━━━━━━━━━━━━━━━━━━━━━ MetaCore专项分流规则 ━━━━━━━━━━━━━━━━━━━━━━🌐
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年11月27日————新建 MetaFacebook 专项分流规则
+// 2026年12月9日————重构升级为 MetaCore，整合 Facebook、Instagram、Threads 及公共底座
+
+// 📘························ [ Facebook ] ···························📘
+
+// 【主站与接口】覆盖网页端、移动端、Graph API 鉴权及 edge-mqtt 长连接
+host-suffix, facebook.com, MetaCore
+
+// 【前端与组件】Facebook 外部登录 SDK 与网页嵌入式组件域名
+host-suffix, facebook.net, MetaCore
+
+// 【短链与视频】Facebook 官方短链及 Watch 视频分享域名
+host-suffix, fb.com, MetaCore
+host-suffix, fb.me, MetaCore
+host-suffix, fb.watch, MetaCore
+
+// 【即时通讯】Messenger 独立网页端、客户端及对话短链
+host-suffix, messenger.com, MetaCore
+host-suffix, m.me, MetaCore
+
+// 📷··················· [ Instagram & Threads ] ·····················📷
+
+// 【Instagram 主域】Instagram 网页版、移动端接口及官方短链
+host-suffix, instagram.com, MetaCore
+host-suffix, ig.me, MetaCore
+
+// 【Instagram 资源】Instagram 专属图片、Reels 视频与静态资源 CDN
+host-suffix, cdninstagram.com, MetaCore
+
+// 【Threads 主域】Threads 网页版及客户端核心域名（覆盖新旧主域）
+host-suffix, threads.com, MetaCore
+host-suffix, threads.net, MetaCore
+
+// 🧱······················ [ 公共底座与资源 ] ·······················🧱
+
+// 【账号中心兜底】Meta 统一登录、跨应用授权与安全验证（务必排在 MetaMuse 之后）
+host-suffix, meta.com, MetaCore
+
+// 【全系媒体 CDN】Facebook、Instagram、Threads 共用的图片与视频流分发网络
+host-suffix, fbcdn.net, MetaCore
+
+// 【附件与预览】站外链接卡片抓取、文件附件及应用沙箱服务域名
+host-suffix, fbsbx.com, MetaCore
+
+// 🌐━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━🌐
