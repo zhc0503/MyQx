@@ -1,0 +1,86 @@
+// 📱━━━━━━━━━━━━━━━━━━━━ GoogleCore专项分流规则 ━━━━━━━━━━━━━━━━━━━━━━📱
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年1月20日————创建文件，建立 Google 基础服务分流规则
+// 2026年1月31日————优化代码界面，逐行注释域名含义
+// 2026年12月9日————合并 General / Mail / Search 为 GoogleCore，清理冗余协议子域
+
+// 👤·························· [ 账户 ] ·····························👤
+
+// 【账户登录】全局统一登录入口，所有 Google 服务的账户认证枢纽
+host-suffix, accounts.google.com, GoogleCore
+
+// 【账户管理】个人账户安全设置、隐私控制与设备管理界面
+host-suffix, myaccount.google.com, GoogleCore
+
+// 【活动记录】搜索历史、位置足迹及跨服务使用记录管理平台
+host-suffix, myactivity.google.com, GoogleCore
+
+// 💳·························· [ 订阅 ] ·····························💳
+
+// 【订阅存储】Google One 订阅管理、存储空间查询及会员权益页面
+host-suffix, one.google.com, GoogleCore
+
+// 【支付账单】支付方式管理、交易记录查询及服务订阅账单中心
+host-suffix, payments.google.com, GoogleCore
+
+// 【数字钱包】存储卡片、票证与通行证的电子钱包服务
+host-suffix, wallet.google.com, GoogleCore
+
+// 【应用商店】Google Play 商店网页端及应用详情页面
+host-suffix, play.google.com, GoogleCore
+
+// 📧·························· [ 邮箱 ] ·····························📧
+
+// 【Gmail 网页端】网页版 Gmail 访问入口
+host-suffix, mail.google.com, GoogleCore
+
+// 【邮箱基础域】覆盖 gmail.com 及第三方客户端 smtp / imap / pop 协议
+host-suffix, gmail.com, GoogleCore
+
+// 【内置聊天】Google Chat（Gmail 内置聊天组件，不加易卡顿）
+host-suffix, chat.google.com, GoogleCore
+
+// 【旧版接口】Gmail 遗留后台数据传输接口
+host-suffix, inbox.google.com, GoogleCore
+
+// 🔍·························· [ 搜索 ] ·····························🔍
+
+// 【谷歌搜索】Google 搜索主站及常用地区入口
+host, www.google.com, GoogleCore
+host-suffix, google.com.hk, GoogleCore
+
+// 🧱·························· [ 通用 ] ·····························🧱
+
+// 【核心接口】Google 主要 API 服务域（含 Play 商店及移动应用数据同步）
+host-suffix, googleapis.com, GoogleCore
+
+// 【内容托管】用户生成内容的存储与分发（邮件附件、Drive 文件等）
+host-suffix, googleusercontent.com, GoogleCore
+
+// 【静态资源】托管 CSS、JavaScript 等前端文件，保障页面正常渲染
+host-suffix, gstatic.com, GoogleCore
+
+// 【图片缓存】用户头像、缩略图及各类图片资源的加速缓存服务
+host-suffix, ggpht.com, GoogleCore
+
+// 【聚合 API】集成式 API 网关，用于 OAuth 认证及第三方插件集成
+host-suffix, apis.google.com, GoogleCore
+
+// 【客户端服务】拼写检查、自动填充与安全浏览等客户端辅助功能
+host-suffix, clients1.google.com, GoogleCore
+
+// 【官方帮助】Google 各产品官方文档中心与故障排查页面
+host-suffix, support.google.com, GoogleCore
+
+// 【统计分析】Firebase 应用分析与 Google Analytics 网页统计服务
+host-suffix, app-analytics-services.com, GoogleCore
+host-suffix, google-analytics.com, GoogleCore
+
+// 📱━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━📱
