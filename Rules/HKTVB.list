@@ -1,0 +1,48 @@
+// 📡━━━━━━━━━━━━━━━━━━━━━━ HKTVB专项分流规则 ━━━━━━━━━━━━━━━━━━━━━━━📡
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年12月9日————新建香港 TVB 及 myTV SUPER 专项分流规则
+
+// 📡·························· [ 核心 ] ·····························📡
+
+// 【TVB 主域名】覆盖 TVB 官网、无线新闻（news.tvb.com）、财经及网页直播入口
+host-suffix, tvb.com, HKTVB
+
+// 【TVB 香港域】TVB 香港本地业务及官方关联站点域名
+host-suffix, tvb.com.hk, HKTVB
+
+// 【myTV SUPER】myTV SUPER 网页端、移动端核心点播与直播接口
+host-suffix, mytvsuper.com, HKTVB
+
+// 📡······················· [ 视频与校验 ] ··························📡
+
+// 【专属视频流】TVB 专属 Akamai/Brightcove 流媒体分发节点
+host, bcbolt446c5271-a.akamaihd.net, HKTVB
+
+// 【播放心跳域】myTV SUPER 播放状态心跳接口，走偏易导致播放中断
+host, mytvsuperlimited.hb.omtrdc.net, HKTVB
+
+// 【会话校验域】myTV SUPER 播放统计与区域状态校验接口
+host, mytvsuperlimited.sc.omtrdc.net, HKTVB
+
+// 【客户端追踪】TVB 客户端起播校验域，缺失易导致部分客户端无法起播
+host, tvbtracking.azurewebsites.net, HKTVB
+
+// 📡······················· [ 生态与海外 ] ··························📡
+
+// 【海外流媒体】TVB Anywhere 官方流媒体平台域名
+host-suffix, tvbanywhere.com, HKTVB
+
+// 【互动与活动】TVB 官方节目互动及活动页面域名
+host-suffix, tvbeventpower.com.hk, HKTVB
+
+// 【北美点播域】EncoreTVB 节目点播服务域名
+host-suffix, encoretvb.com, HKTVB
+
+// 📡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━📡
