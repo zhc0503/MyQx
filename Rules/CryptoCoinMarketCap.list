@@ -1,0 +1,25 @@
+// 🪙━━━━━━━━━━━━━━━━ CryptoCoinMarketCap专项分流规则 ━━━━━━━━━━━━━━━━━🪙
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年12月9日————新建 CryptoCoinMarketCap 专项分流规则
+
+// 🪙·························· [ 核心 ] ·····························🪙
+
+// 【主站与资源】覆盖行情主站、DexScan、开发者 API（pro-api）及图标 CDN（s2 / s3）
+host-suffix, coinmarketcap.com, CryptoCoinMarketCap
+
+// 【官方短链】CoinMarketCap 官方短网址与页面跳转域名
+host-suffix, cmc.io, CryptoCoinMarketCap
+
+// 🪙·························· [ 客服 ] ·····························🪙
+
+// 【工单支持】CoinMarketCap 帮助中心与客服工单后台域名
+host, coinmarketcap.zendesk.com, CryptoCoinMarketCap
+
+// 🪙━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━🪙
