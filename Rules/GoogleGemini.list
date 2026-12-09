@@ -9,7 +9,7 @@
 // 
 // 2026年1月20日————新建专项分流规则
 // 2026年1月31日————优化代码界面，逐行注释域名含义
-// 2026年12月9日————并入 NotebookLM，补充 AI Studio，收窄 Colab 匹配范围
+// 2026年12月9日————并入 NotebookLM，补充 AI Studio，收窄 Colab 与 usercontent 匹配范围
 
 // 👻·························· [ 核心 ] ·····························👻
 
@@ -53,9 +53,6 @@ host-suffix, proactivebackend-pa.googleapis.com, GoogleGemini
 
 // 【视频生成核心】核心内容域名，解决视频生成黑屏、加载或下载失败问题
 host, contribution.usercontent.google.com, GoogleGemini
-
-// 【内容分发节点】Google 内容分发网络（CDN），用于视频流等大文件传输
-host-suffix, usercontent.google.com, GoogleGemini
 
 // 👻·························· [ 生态工具 ] ·························👻
 
