@@ -1,0 +1,29 @@
+// 💬━━━━━━━━━━━━━━━━━━━ MetaWhatsApp专项分流规则 ━━━━━━━━━━━━━━━━━━━━💬
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年12月9日————更名并重构为 MetaWhatsApp，统一 Meta 系命名与代码风格
+
+// 💬·························· [ 核心 ] ·····························💬
+
+// 【主站与网页端】WhatsApp 官网、网页版客户端及基础账户服务入口
+host-suffix, whatsapp.com, MetaWhatsApp
+
+// 【通讯与媒体域】核心消息收发、语音视频信令及图片/文件传输通道
+host-suffix, whatsapp.net, MetaWhatsApp
+
+// 【官方短链接】WhatsApp 一键发起对话与群组邀请短网址
+host-suffix, wa.me, MetaWhatsApp
+
+// 💬·························· [ 扩展 ] ·····························💬
+
+// 【商业与关联域】WhatsApp Business 商业服务及官方关联域名
+host-suffix, whatsapp.biz, MetaWhatsApp
+host-suffix, whatsapp.org, MetaWhatsApp
+
+// 💬━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━💬
