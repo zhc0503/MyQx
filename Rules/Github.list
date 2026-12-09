@@ -1,6 +1,6 @@
-// 👻━━━━━━━━━━━━━━━━━━━━ Github专项分流规则 ━━━━━━━━━━━━━━━━━━━━━👻
+// 👻━━━━━━━━━━━━━━━━━━━━━ Github专项分流规则 ━━━━━━━━━━━━━━━━━━━━━━👻
 // 
-//              ⋆｡˚         ⋆     
+//              ⋆｡˚         ⋆     
 //          .        /\_/\      ˚✧
 //               ~~~( •₋• )~~~ 
 //         ⋆      ฅ/  By  \ฅ    ˚
@@ -9,16 +9,36 @@
 // 
 // 2026年1月20日————新建专项分流规则
 // 2026年1月31日————优化代码界面，逐行注释域名含义
-// 2026年2月13日————增加Gist分流规则
+// 2026年2月13日————增加 Gist 分流规则
 // 2026年11月28日————增加 GitHub 主域名
+// 2026年12月9日————收拢 usercontent 后缀，补齐静态资源、Pages 与容器域，统一格式
 
 // 👻·························· [ 核心 ] ·····························👻
 
-// GitHub 官网主域名
-HOST-SUFFIX, github.com, Github
+// 【主站与接口】网页端、Gist、API 及代码拉取核心入口（覆盖 gist / api / codeload 等子域）
+host-suffix, github.com, Github
 
-//Github Raw 托管
-HOST, raw.githubusercontent.com, Github
-HOST, gist.githubusercontent.com, Github
+// 【用户内容托管】统一覆盖 Raw、Gist 文件、Release 安装包下载、头像与仓库图片
+host-suffix, githubusercontent.com, Github
+
+// 【前端静态资源】托管 CSS、JavaScript 与图标文件，避免网页排版错乱或白屏
+host-suffix, githubassets.com, Github
+
+// 👻························ [ 托管与生态 ] ·························👻
+
+// 【静态网页托管】GitHub Pages 站点访问域名
+host-suffix, github.io, Github
+
+// 【容器镜像仓库】GitHub Container Registry，用于 Docker 镜像拉取加速
+host-suffix, ghcr.io, Github
+
+// 【网页编辑器】GitHub 网页版轻量代码阅读与编辑环境（仓库页按 . 触发）
+host-suffix, github.dev, Github
+
+// 【应用与通知】GitHub 邮件附件、图片代理及官方客户端关联域名
+host-suffix, githubapp.com, Github
+
+// 【官方短链接】GitHub 历史短网址跳转域名
+host-suffix, git.io, Github
 
 // 👻━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━👻
