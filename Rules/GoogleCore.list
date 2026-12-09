@@ -9,7 +9,7 @@
 // 
 // 2026年1月20日————创建文件，建立 Google 基础服务分流规则
 // 2026年1月31日————优化代码界面，逐行注释域名含义
-// 2026年12月9日————合并 General / Mail / Search 为 GoogleCore，清理冗余协议子域
+// 2026年12月9日————合并 General/Mail/Search，补齐 Drive/Keep 及 google.com 兜底
 
 // 👤·························· [ 账户 ] ·····························👤
 
@@ -21,6 +21,9 @@ host-suffix, myaccount.google.com, GoogleCore
 
 // 【活动记录】搜索历史、位置足迹及跨服务使用记录管理平台
 host-suffix, myactivity.google.com, GoogleCore
+
+// 【密码管理】Google 密码管理工具与通行密钥同步界面
+host-suffix, passwords.google.com, GoogleCore
 
 // 💳·························· [ 订阅 ] ·····························💳
 
@@ -50,37 +53,36 @@ host-suffix, chat.google.com, GoogleCore
 // 【旧版接口】Gmail 遗留后台数据传输接口
 host-suffix, inbox.google.com, GoogleCore
 
-// 🔍·························· [ 搜索 ] ·····························🔍
+// 🗂️······················· [ 办公与云盘 ] ··························🗂️
 
-// 【谷歌搜索】Google 搜索主站及常用地区入口
+// 【谷歌云盘】Google Drive 网页端及文件浏览入口
+host-suffix, drive.google.com, GoogleCore
+
+// 【在线文档】Google Docs / Sheets / Slides 协同办公套件
+host-suffix, docs.google.com, GoogleCore
+host-suffix, sheets.google.com, GoogleCore
+host-suffix, slides.google.com, GoogleCore
+
+// 【谷歌便签】Google Keep 网页端与跨设备笔记同步入口
+host-suffix, keep.google.com, GoogleCore
+
+// 【日历与通讯录】Google Calendar 日程管理与 Contacts 联系人同步
+host-suffix, calendar.google.com, GoogleCore
+host-suffix, contacts.google.com, GoogleCore
+
+// 【视频会议】Google Meet 在线会议网页端入口
+host-suffix, meet.google.com, GoogleCore
+
+// 🔍························ [ 日常工具 ] ···························🔍
+
+// 【谷歌搜索】Google 搜索主站（含 Google Finance）及香港地区入口
 host, www.google.com, GoogleCore
 host-suffix, google.com.hk, GoogleCore
 
-// 🧱·························· [ 通用 ] ·····························🧱
+// 【谷歌地图】Google Maps 网页版与地点检索服务
+host-suffix, maps.google.com, GoogleCore
 
-// 【核心接口】Google 主要 API 服务域（含 Play 商店及移动应用数据同步）
-host-suffix, googleapis.com, GoogleCore
+// 【谷歌相册】Google Photos 照片备份、浏览与分享入口
+host-suffix, photos.google.com, GoogleCore
 
-// 【内容托管】用户生成内容的存储与分发（邮件附件、Drive 文件等）
-host-suffix, googleusercontent.com, GoogleCore
-
-// 【静态资源】托管 CSS、JavaScript 等前端文件，保障页面正常渲染
-host-suffix, gstatic.com, GoogleCore
-
-// 【图片缓存】用户头像、缩略图及各类图片资源的加速缓存服务
-host-suffix, ggpht.com, GoogleCore
-
-// 【聚合 API】集成式 API 网关，用于 OAuth 认证及第三方插件集成
-host-suffix, apis.google.com, GoogleCore
-
-// 【客户端服务】拼写检查、自动填充与安全浏览等客户端辅助功能
-host-suffix, clients1.google.com, GoogleCore
-
-// 【官方帮助】Google 各产品官方文档中心与故障排查页面
-host-suffix, support.google.com, GoogleCore
-
-// 【统计分析】Firebase 应用分析与 Google Analytics 网页统计服务
-host-suffix, app-analytics-services.com, GoogleCore
-host-suffix, google-analytics.com, GoogleCore
-
-// 📱━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━📱
+// 【谷歌翻译】Google Translate
