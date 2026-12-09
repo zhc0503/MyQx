@@ -1,0 +1,45 @@
+// 🍎━━━━━━━━━━━━━━━━━━━━ AppleNews专项分流规则 ━━━━━━━━━━━━━━━━━━━━━━🍎
+// 
+//              ⋆｡˚         ⋆     
+//          .        /\_/\      ˚✧
+//               ~~~( •₋• )~~~ 
+//         ⋆      ฅ/  By  \ฅ    ˚
+//                 · 喵大人 ·       ⋆
+//            ˚✧       ⋆      ○
+// 
+// 2026年12月9日————新建 Apple News 专项分流规则
+
+// 🍎·························· [ 核心 ] ·····························🍎
+
+// 【新闻短链域】Apple News 分享链接与网页跳转核心域名
+host-suffix, apple.news, AppleNews
+
+// 【客户端主接口】Apple News 核心内容拉取与客户端通信接口
+host, news-client.apple.com, AppleNews
+
+// 【搜索接口】Apple News 应用内频道、话题与文章搜索服务
+host, news-client-search.apple.com, AppleNews
+
+// 【边缘配置节点】下发地区配置、信息流分发与服务可用性校验的核心接口
+host, news-edge.apple.com, AppleNews
+
+// 【事件与状态域】客户端事件上报与区域状态同步接口
+host, news-events.apple.com, AppleNews
+
+// 【新闻通讯接口】Apple News 每日精选与邮件通讯关联接口
+host, newsletter-edge.apple.com, AppleNews
+
+// 🍎······················· [ 资源与统计 ] ··························🍎
+
+// 【静态资源域】文章配图、排版字体与媒体封面加载域名
+host, news-assets.apple.com, AppleNews
+
+// 【阅读统计域】Apple News 出版商阅读计量与统计校验域名
+host, apple.comscoreresearch.com, AppleNews
+
+// 🍎······················· [ 区域校验 ] ····························🍎
+
+// 【地理定位校验】苹果系统级 IP 归属地检测接口，解锁 Apple News 地区限制的关键
+host, gspe1-ssl.ls.apple.com, AppleNews
+
+// 🍎━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━🍎
