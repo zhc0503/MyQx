@@ -1,48 +1,45 @@
-// 📺━━━━━━━━━━━━━━━━━━━━ GoogleYouTube专项分流规则 ━━━━━━━━━━━━━━━━━━━━━📺
+// 📺━━━━━━━━━━━━━━━━━━━━ GoogleYouTube专项分流规则 ━━━━━━━━━━━━━━━━━━━━📺
 // 
-//              ⋆｡˚         ⋆     
+//              ⋆｡˚         ⋆     
 //          .        /\_/\      ˚✧
 //               ~~~( •₋• )~~~ 
 //         ⋆      ฅ/  By  \ฅ    ˚
 //                 · 喵大人 ·       ⋆
 //            ˚✧       ⋆      ○
 // 
-// 2026年2月24日————新建专项分流规则
-// 2026年2月24日————优化代码界面，逐行注释域名含义
-// 2026年2月6日————
+// 2026年2月24日————新建专项分流规则，逐行注释域名含义
+// 2026年12月9日————清理冗余子域，统一注释与排版格式
 
 // 📺·························· [ 核心 ] ·····························📺
 
-// > YouTube 核心网页与 App 接口
-// 主域名，负责网页版访问及基础 API
+// 【YouTube 主域名】网页版、移动端及 YouTube Music / 历史同步核心入口
 host-suffix, youtube.com, GoogleYouTube
-// 视频流域名，所有的视频缓冲和播放数据都跑在这里，最吃带宽
+
+// 【视频流媒体】视频缓冲与播放数据核心域名，主要带宽消耗通道
 host-suffix, googlevideo.com, GoogleYouTube
-// 谷歌旗下的 YouTube 推广与品牌相关域名
-host-suffix, withyoutube.com, GoogleYouTube
-// YouTube 官方短链接，常用于分享视频
+
+// 【官方短链接】YouTube 分享用短网址域名
 host-suffix, youtu.be, GoogleYouTube
-// 嵌入式播放器域名，用于在外部网站播放且不记录 Cookie
-host-suffix, youtube-nocookie.com, GoogleYouTube
-// YouTube 教育频道专用域名
-host-suffix, youtubeeducation.com, GoogleYouTube
-// 网页版用户界面加载的负载均衡域名
-host-suffix, youtube-ui.l.google.com, GoogleYouTube
-// 图片服务器，负责加载视频缩略图、头像等静态资源
+
+// 【图片静态资源】负责加载视频缩略图、封面与页面静态资源
 host-suffix, ytimg.com, GoogleYouTube
 
-// 📺··························· [ API ] ······························📺
+// 【无痕嵌入播放】用于站外嵌入播放且不记录 Cookie 的播放器域名
+host-suffix, youtube-nocookie.com, GoogleYouTube
 
-// 流量上报与搜索建议，也是同步播放历史的核心
-host, s.youtube.com, GoogleYouTube
-// 移动端 App 的核心内部 API 接口
+// 【界面负载均衡】网页版用户界面加载的负载均衡域名
+host-suffix, youtube-ui.l.google.com, GoogleYouTube
+
+// 【品牌与教育】YouTube 官方推广与教育频道专用域名
+host-suffix, withyoutube.com, GoogleYouTube
+host-suffix, youtubeeducation.com, GoogleYouTube
+
+// 📺·························· [ 专属接口 ] ·························📺
+
+// 【移动端核心 API】独立拦截，防止被 GoogleCore 的 googleapis.com 吃掉
 host, youtubei.googleapis.com, GoogleYouTube
-// 存储用户头像、频道图标等高保定内容的 CDN
+
+// 【频道高清图标】独立拦截，防止被 GoogleCore 的 ggpht.com 吃掉
 host, yt3.ggpht.com, GoogleYouTube
-
-// 📺······················ [ YouTube Music ] ·······················📺
-
-// YouTube Music 网页版及 App 的专属域名
-host-suffix, music.youtube.com, GoogleYouTube
 
 // 📺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━📺
