@@ -85,4 +85,56 @@ host-suffix, maps.google.com, GoogleCore
 // 【谷歌相册】Google Photos 照片备份、浏览与分享入口
 host-suffix, photos.google.com, GoogleCore
 
-// 【谷歌翻译】Google Translate
+// 【谷歌翻译】Google Translate 网页端翻译服务
+host-suffix, translate.google.com, GoogleCore
+
+// 【谷歌学术】Google Scholar 论文与文献检索入口
+host-suffix, scholar.google.com, GoogleCore
+
+// 【浏览器商店】Chrome 应用商店及扩展程序下载入口
+host-suffix, chromewebstore.google.com, GoogleCore
+host-suffix, chrome.google.com, GoogleCore
+
+// 🧱·························· [ 通用 ] ·····························🧱
+
+// 【核心接口】Google 主要 API 服务域（含 OAuth2、Google One 订阅与 Drive 接口）
+host-suffix, googleapis.com, GoogleCore
+
+// 【内容托管】用户生成内容的存储与分发（邮件附件、相册原图、Drive 文件等）
+host-suffix, googleusercontent.com, GoogleCore
+
+// 【大文件分发】Google 内容分发域（覆盖 Drive 实际下载域 drive.usercontent）
+host-suffix, usercontent.google.com, GoogleCore
+
+// 【静态资源】托管 CSS、JavaScript 等前端文件，保障页面正常渲染
+host-suffix, gstatic.com, GoogleCore
+
+// 【图片缓存】用户头像、缩略图及各类图片资源的加速缓存服务
+host-suffix, ggpht.com, GoogleCore
+
+// 【证书与分发】Google 证书状态校验（pki.goog）及组件/媒体缓存分发域
+host-suffix, pki.goog, GoogleCore
+host-suffix, gvt1.com, GoogleCore
+host-suffix, gvt2.com, GoogleCore
+
+// 【聚合 API】集成式 API 网关，用于 OAuth 认证及第三方插件集成
+host-suffix, apis.google.com, GoogleCore
+
+// 【人机验证】第三方网站常用的 reCAPTCHA 验证域，防止验证码刷不出来
+host-suffix, recaptcha.net, GoogleCore
+
+// 【官方短链接】覆盖 Google Maps 分享短链（maps.app.goo.gl）及官方短址
+host-suffix, goo.gl, GoogleCore
+host-suffix, g.co, GoogleCore
+
+// 【官方帮助】Google 各产品官方文档中心与故障排查页面
+host-suffix, support.google.com, GoogleCore
+
+// 【统计分析】Firebase 应用分析与 Google Analytics 网页统计服务
+host-suffix, app-analytics-services.com, GoogleCore
+host-suffix, google-analytics.com, GoogleCore
+
+// 【谷歌主域兜底】覆盖其余未单独列出的 *.google.com 服务（务必将本文件排在 Gemini/YouTube/Voice 之后）
+host-suffix, google.com, GoogleCore
+
+// 📱━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━📱
