@@ -8,27 +8,40 @@
 //            ˚✧       ⋆      ○
 // 
 // 2026年12月18日————新建 PlasmaOne 专项分流规则（初版骨架）
-// 2026年12月18日————依据 QX 抓包日志补齐 plasma-one.tech 后端、Privy 登录、通知与图标域
+// 2026年12月18日————依据 QX 抓包日志补齐后端、Privy 登录、通知与商户图标域
+// 2026年12月18日————调研定版：补齐 plasma.org、privy.systems、Sumsub KYC 及官方浏览器
 
 // 💳·························· [ 核心 ] ·····························💳
 
-// 【官方主域】覆盖 Plasma 主站及 n.plasma.to 等子域服务
+// 【官方主站域】覆盖 Plasma 官网、/personal 消费端页面、文档与账户/资产服务
+host-suffix, plasma.org, PlasmaOne
+
+// 【主链与服务域】覆盖 n.plasma.to、rpc.plasma.to 及 app.plasma.to 等子域
 host-suffix, plasma.to, PlasmaOne
 
 // 【App 后端域】覆盖 pay-tasks、pay-biz-bff 接口及 pay-tasks-ws 长连接
 host-suffix, plasma-one.tech, PlasmaOne
 
-// 💳······················ [ 登录与通知 ] ···························💳
+// 💳······················ [ 登录与 KYC ] ···························💳
 
 // 【登录鉴权】Privy 登录与嵌入式钱包核心服务（auth.privy.io 等）
 host-suffix, privy.io, PlasmaOne
 
-// 【通知服务】Knock 应用内消息与通知流接口（api.knock.app）
+// 【钱包 RPC】Privy 嵌入式钱包所需 RPC 通道（*.rpc.privy.systems）
+host-suffix, privy.systems, PlasmaOne
+
+// 【身份验证】Sumsub KYC 实名认证 API 与核验跳转页面
+host-suffix, sumsub.com, PlasmaOne
+
+// 💳······················ [ 通知与资源 ] ···························💳
+
+// 【通知与图标】Knock 应用内通知接口及 Triqai 商户/品牌 Logo 图片域
 host-suffix, knock.app, PlasmaOne
-
-// 💳·························· [ 资源 ] ·····························💳
-
-// 【图标资源】疑似商户/品牌 Logo 静态图片域，精确匹配避免误伤其他流量
 host, logos.triqai.com, PlasmaOne
+
+// 💳························ [ 链上生态 ] ···························💳
+
+// 【区块浏览器】Plasma 链官方浏览器（Routescan 实例），用于核对链上入金与返现
+host-suffix, plasmascan.to, PlasmaOne
 
 // 💳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━💳
